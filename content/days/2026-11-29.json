@@ -1,0 +1,145 @@
+{
+  "date": "2026-11-29",
+  "title": "SGS Weekly Recap Top 5",
+  "tagline": "The week in power: where the world leaned, and why.",
+  "video_credits": [],
+  "discovery_note": "Overall, the week leaned Slightly Globalist.",
+  "stories": [
+    {
+      "rank": 5,
+      "headline": "Iran whips a singer for no headscarf",
+      "summary": "Iran whipped a singer and four musicians 74 times in the city of Qom. They were punished for a 2024 online concert without a headscarf, and banned from music and travel for two years.",
+      "label": "Strongly Globalist",
+      "why": "The state punished a woman's body, voice and job.",
+      "sources": [
+        {
+          "name": "Hengaw",
+          "url": "https://hengaw.org/en/content/news-sentences-2026-11-23-18283"
+        },
+        {
+          "name": "IranWire",
+          "url": "https://iranwire.com/en/news/160645-appeals-court-upholds-lashing-sentence-for-iranian-female-singer-and-co-defendants/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/business/media-telecom/iran-carries-out-flogging-singer-her-team-iranian-website-says-2026-11-23/"
+        }
+      ],
+      "what_it_means": "The state decides what a woman wears and whether she can sing, and artists lose their living.",
+      "economic_impact": "Artists lose their living.",
+      "everyday_example": "It's like a landlord fining you for your clothes and locking you out of the job.",
+      "image": "media/2026-11-29/bg_5.jpg"
+    },
+    {
+      "rank": 4,
+      "headline": "Canada lets Quebec keep its symbols ban",
+      "summary": "Canada's Supreme Court upheld most of Quebec's Bill 21. Teachers, police and other public workers still can't wear a hijab, turban, kippah or cross at work. The province used its override power to set aside some charter rights.",
+      "label": "Slightly Globalist",
+      "why": "Local power was used to take a freedom away.",
+      "sources": [
+        {
+          "name": "CCLA",
+          "url": "https://ccla.org/press-release/ccla-disappointed-by-supreme-court-decision-on-quebecs-bill-21-calls-for-recognition-of-its-harmful-impact/"
+        },
+        {
+          "name": "The Black Observer",
+          "url": "https://theblackobserver.com/black-lawyers-argued-the-override-has-limits-the-court-upheld-bill-21-and-manitobas-premier-calls-it-racism/"
+        },
+        {
+          "name": "Supreme Court of Canada",
+          "url": "https://www.scc-csc.gc.ca/judgments-jugements/cb/2026/41231/"
+        }
+      ],
+      "what_it_means": "A province can switch off some of your rights by vote, and workers stay shut out of public jobs.",
+      "economic_impact": "Workers stay shut out of public jobs.",
+      "everyday_example": "It's like your town saying you can keep your job only if you take off your wedding ring.",
+      "image": "media/2026-11-29/bg_4.jpg"
+    },
+    {
+      "rank": 3,
+      "headline": "Ukraine offers a Black Sea grain truce",
+      "summary": "Ukraine's foreign minister sent terms for a Black Sea ceasefire to keep grain ships moving. Russia wants oil exports added, and hasn't answered. Russian strikes also forced Ukraine to stop selling electricity abroad.",
+      "label": "Slightly Sovereign",
+      "why": "A real offer to cool the war, but only an offer.",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/26/8064752/"
+        },
+        {
+          "name": "War History",
+          "url": "https://warhistory.org/maps/ukraine/2026-11-27/ukraines-fm-sybiha-says-in-kyiv-that-ukraine-has-proposed-black-sea-truce-terms-for-safe-shipping-and-grain-exports-and-that-russia-wants-oil-exports-included"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
+        }
+      ],
+      "what_it_means": "They're talking about a pause, but nothing is signed, and Ukraine loses power-export money.",
+      "economic_impact": "Ukraine loses power-export money.",
+      "everyday_example": "It's like neighbors agreeing to talk about the driveway while still throwing rocks.",
+      "image": "media/2026-11-29/bg_3.jpg"
+    },
+    {
+      "rank": 2,
+      "headline": "Kuwait drone strike kills two Italians",
+      "summary": "Drones hit an air-defense site in Kuwait. Two Italian technicians from the German arms maker were killed by falling debris. Kuwait and Italy blamed Iran, which denies it and calls it a false flag.",
+      "label": "Moderately Globalist",
+      "why": "A big-power war spread and killed outsiders.",
+      "sources": [
+        {
+          "name": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/11/iranian-drone-attack-kuwait-leaves-two-italians-dead"
+        },
+        {
+          "name": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-denies-responsibility-attack-kuwait-killed-two-italians"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/asia-pacific/two-italians-killed-iranian-drone-attack-kuwait-italy-says-2026-11-26/"
+        }
+      ],
+      "what_it_means": "A big-power war is now killing workers who aren't even in the fight.",
+      "economic_impact": "Oil holds near $96 for Brent.",
+      "everyday_example": "It's like a fight on your street, and the repairman fixing your fence gets hit.",
+      "image": "media/2026-11-29/bg_2.jpg"
+    },
+    {
+      "rank": 1,
+      "headline": "Trump proposes new tariffs on 14 partners",
+      "summary": "The US trade chief proposed new tariffs on 14 trading partners. They include China, the EU, Japan, India and Vietnam. Rates run from 15 percent to 35 percent, and nothing starts yet.",
+      "label": "Slightly Sovereign",
+      "why": "Protecting home industry, but only a proposal.",
+      "sources": [
+        {
+          "name": "Reason",
+          "url": "https://reason.com/volokh/2026/11/28/trumps-new-excess-capacity-tariffs-may-be-his-most-egregious-yet/"
+        },
+        {
+          "name": "Appleton",
+          "url": "https://barryappleton.substack.com/p/new-us-excess-capacity-tariffs-who"
+        },
+        {
+          "name": "The Prospect",
+          "url": "https://prospect.org/2026/11/25/trump-incoherent-tariffs-china-policy-jamieson-greer/"
+        },
+        {
+          "name": "USTR",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/"
+        }
+      ],
+      "what_it_means": "America is putting a price on cheap, government-backed imports.",
+      "economic_impact": "Some of that cost reaches shoppers.",
+      "everyday_example": "It's like a shop owner charging a fee on a rival whose rich uncle pays the rent.",
+      "image": "media/2026-11-29/bg_1.jpg"
+    }
+  ],
+  "video": "media/2026-11-29/episode.mp4",
+  "poster": "media/2026-11-29/poster.jpg",
+  "thumbnail": "media/2026-11-29/thumbnail.png"
+}
