@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-06",
+  "title": "SGS Weekly Recap Top 5",
+  "tagline": "The week in power: where the world leaned, and why.",
+  "video_credits": [],
+  "discovery_note": "Overall, the week leaned Slightly Globalist.",
+  "stories": [
+    {
+      "rank": 5,
+      "headline": "Court lets Maine keep its school shot rule",
+      "summary": "The Supreme Court turned down a Maine father's emergency request, so his son can't attend school without the required shots.",
+      "label": "Moderately Globalist",
+      "why": "Power stayed local, but it took a choice from parents.",
+      "sources": [
+        {
+          "name": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/"
+        },
+        {
+          "name": "We The Patriots USA",
+          "url": "https://wethepatriotsusa.org/breaking-supreme-court-denies-emergency-relief-in-maine-vaccine-lawsuit/"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/supreme-court-vaccine-maine-6f86aa705fbbc0f919db0113cfc42b18"
+        }
+      ],
+      "what_it_means": "A family's faith no longer counts as a reason to skip a school shot.",
+      "economic_impact": "Families who say no pay for private school or homeschool.",
+      "everyday_example": "It's like a gym ending faith exceptions: no exceptions, or no entry.",
+      "image": "media/2026-12-06/bg_5.jpg"
+    },
+    {
+      "rank": 4,
+      "headline": "Australia's online duty of care becomes law",
+      "summary": "Australia signed its Digital Duty of Care law. Apps must stop foreseeable harm, or face fines up to 5 percent of global revenue. The US ambassador warned it will push apps to censor lawful speech.",
+      "label": "Strongly Globalist",
+      "why": "A central regulator gains power over what people can say.",
+      "sources": [
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/australia-digital-duty-care-bill-passes-censoring-speech"
+        },
+        {
+          "name": "The Well News",
+          "url": "https://www.thewellnews.com/technology/australia-passes-digital-duty-of-care-over-us-objections/"
+        },
+        {
+          "name": "Australian legislation",
+          "url": "https://www.legislation.gov.au/C2026A00117/latest/details"
+        }
+      ],
+      "what_it_means": "A vague rule plus huge fines means delete first, ask later.",
+      "economic_impact": "Compliance costs hit small sites too.",
+      "everyday_example": "It's like a coffee shop getting fined for anything customers say, so the owner bans talking.",
+      "image": "media/2026-12-06/bg_4.jpg"
+    },
+    {
+      "rank": 3,
+      "headline": "Russian strikes kill 24; NATO splits on missiles",
+      "summary": "Russian strikes killed 24 people across Ukraine and hit the National Opera. Poland asked NATO to shoot down Russian missiles over Ukraine, but NATO couldn't agree.",
+      "label": "Moderately Globalist",
+      "why": "More killing, and more pressure to widen a bloc war.",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065730/"
+        },
+        {
+          "name": "Democracy Now!",
+          "url": "https://www.democracynow.org/2026/12/3/headlines"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/"
+        }
+      ],
+      "what_it_means": "Civilians pay again, and the alliance nearly stepped deeper into the war.",
+      "economic_impact": "Rebuilding costs keep climbing.",
+      "everyday_example": "It's like a neighbor's fight spilling into the street, while the block debates jumping in.",
+      "image": "media/2026-12-06/bg_3.jpg"
+    },
+    {
+      "rank": 2,
+      "headline": "Congress passes Epstein Files Act II",
+      "summary": "Congress passed the Epstein Files Transparency Act II, 419 to 4 in the House, and unanimously in the Senate. Victims and states can sue the Justice Department to force out more files. If the President does nothing for 10 days, not counting Sundays, it becomes law.",
+      "label": "Moderately Sovereign",
+      "why": "Victims and states get the power to pry the files open.",
+      "sources": [
+        {
+          "name": "Uncovered Investigates",
+          "url": "https://uncoveredinvestigates.substack.com/p/opinion-congress-wrote-the-epstein"
+        },
+        {
+          "name": "DisclosureWorks",
+          "url": "https://publications.disclosureworks.ai/legislation/efta-ii-memo/2026-10/"
+        },
+        {
+          "name": "Butterfly Bureau",
+          "url": "https://butterflybureau.substack.com/p/epstein-news-today-house-passes-epstein"
+        },
+        {
+          "name": "Congress.gov",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+        }
+      ],
+      "what_it_means": "Congress is forcing the files open, with teeth this time.",
+      "economic_impact": "Powerful people named in the files face more risk.",
+      "everyday_example": "It's like letting any homeowner sue the board to see the books.",
+      "image": "media/2026-12-06/bg_2.jpg"
+    },
+    {
+      "rank": 1,
+      "headline": "Mines, tanker blasts and a downed F-16 in Hormuz",
+      "summary": "Iran's Revolutionary Guards said three oil tankers hit mines in the Strait of Hormuz. Then an American F-16 went down there, and a drone boat rescued the pilot. Iran keeps the strait shut until the US meets its terms.",
+      "label": "Strongly Globalist",
+      "why": "One state is gating a sea lane the whole world shares.",
+      "sources": [
+        {
+          "name": "gCaptain",
+          "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/"
+        },
+        {
+          "name": "The War Zone",
+          "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz"
+        },
+        {
+          "name": "Democracy Now!",
+          "url": "https://www.democracynow.org/2026/12/3/headlines"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46"
+        }
+      ],
+      "what_it_means": "One government is using a sea lane the whole world shares as a weapon.",
+      "economic_impact": "Shipping costs rise, and that shows up in fuel and food prices.",
+      "everyday_example": "It's like one neighbor mining the only road out of town.",
+      "image": "media/2026-12-06/bg_1.jpg"
+    }
+  ],
+  "video": "media/2026-12-06/episode.mp4",
+  "poster": "media/2026-12-06/poster.jpg",
+  "thumbnail": "media/2026-12-06/thumbnail.png"
+}
