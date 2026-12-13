@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-13",
+  "title": "SGS Weekly Recap Top 5",
+  "tagline": "The week in power: where the world leaned, and why.",
+  "video_credits": [],
+  "discovery_note": "Overall, the week leaned Slightly Globalist.",
+  "stories": [
+    {
+      "rank": 5,
+      "headline": "German states push to review an AfD ban",
+      "summary": "Days after the AfD won its first German state, ten states moved to study banning the party, with a vote on December 18.",
+      "label": "Moderately Globalist",
+      "why": "Power shifts from voters to those who decide which parties exist",
+      "sources": [
+        {
+          "name": "Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/12/german-states-push-afd-ban-review-as-party-tops-national-polls/"
+        },
+        {
+          "name": "IntelliNews",
+          "url": "https://www.intellinews.com/germany-split-down-the-middle-on-afd-ban-after-far-right-takes-first-state/"
+        },
+        {
+          "name": "Brussels Reporter",
+          "url": "https://brusselsreporter.com/europe/2026/protests-across-germany-urge-constitutional/"
+        }
+      ],
+      "what_it_means": "Right after voters picked a party, leaders looked at outlawing it.",
+      "economic_impact": "That adds political risk in Europe's biggest economy.",
+      "everyday_example": "It's like a club electing a new president, and the old board asking to ban him.",
+      "image": "media/2026-12-13/bg_5.jpg"
+    },
+    {
+      "rank": 4,
+      "headline": "Court, 9 to 0: what you watch stays private",
+      "summary": "The Supreme Court ruled 9 to 0 for a man who joined a free sports site. The site shared which videos he watched, and a 1988 privacy law covers him.",
+      "label": "Moderately Sovereign",
+      "why": "Power over personal data moves back to the individual",
+      "sources": [
+        {
+          "name": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/supreme-court-allows-suit-over-data-sharing-based-on-decades-old-video-privacy-law-to-proceed/"
+        },
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/supreme-court-opens-meta-pixel-lawsuits-to-free-subscribers"
+        },
+        {
+          "name": "Ballotpedia",
+          "url": "https://ballotpedia.org/Salazar_v._Paramount_Global"
+        },
+        {
+          "name": "Cornell LII",
+          "url": "https://www.law.cornell.edu/supremecourt/text/25%E2%80%93459"
+        }
+      ],
+      "what_it_means": "Your viewing history is protected, even when you didn't pay.",
+      "economic_impact": "Sites using tracking code face more lawsuit risk.",
+      "everyday_example": "It's like a video store that can't share what you rented, even on a free mailing list.",
+      "image": "media/2026-12-13/bg_4.jpg"
+    },
+    {
+      "rank": 3,
+      "headline": "EU talks on scanning private chats collapse",
+      "summary": "Europe's talks on Chat Control, a plan to scan private messages, ended with no deal. Governments wanted everyone's chats scanned, but the Parliament said suspects only.",
+      "label": "Slightly Sovereign",
+      "why": "A big surveillance push was stopped, for now",
+      "sources": [
+        {
+          "name": "Patrick Breyer",
+          "url": "https://www.patrick-breyer.de/en/chat-control-2-0-talks-end-without-deal-eu-member-states-block-child-protection-law/"
+        },
+        {
+          "name": "chatcontrol.info",
+          "url": "https://chatcontrol.info/trilogue/"
+        }
+      ],
+      "what_it_means": "For now, Europe won't make apps read everyone's private chats.",
+      "economic_impact": "Apps keep their encryption, but the fight could return in 2027.",
+      "everyday_example": "It's like a landlord demanding a key to every bedroom, and the tenants saying no.",
+      "image": "media/2026-12-13/bg_3.jpg"
+    },
+    {
+      "rank": 2,
+      "headline": "UK sets under-16 social media ban with ID checks",
+      "summary": "The UK set its under-16 social media ban. From May 26, 2027, apps must block under-16 accounts with checks like photo ID or face scans, so many adults must prove their age too. No new vote was held.",
+      "label": "Strongly Globalist",
+      "why": "The state gains a way to tie real names to online speech",
+      "sources": [
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/uk-social-media-ban-face-scans-passports"
+        },
+        {
+          "name": "Big Brother Watch",
+          "url": "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-responds-to-under-16s-social-media-ban-regulations/"
+        },
+        {
+          "name": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/lisa-nandys-statement-on-social-media-regulations-to-raise-the-age-of-social-media-access-to-16"
+        }
+      ],
+      "what_it_means": "To keep kids off, millions of adults must show ID online.",
+      "economic_impact": "Checking firms gain a gold mine of ID data.",
+      "everyday_example": "It's like a bar carding everyone, then keeping a copy of your license.",
+      "image": "media/2026-12-13/bg_2.jpg"
+    },
+    {
+      "rank": 1,
+      "headline": "Saudi strike hits Yemen prison; Houthis hit back",
+      "summary": "A Saudi airstrike hit a prison in northern Yemen. Officials in the rebel-held north say more than 50 died, though counts vary. The next day, the Houthis claimed attacks on a Saudi Red Sea port and an oil pipeline, and threatened the capital's financial district.",
+      "label": "Strongly Globalist",
+      "why": "Civilians die, and shared energy routes become weapons",
+      "sources": [
+        {
+          "name": "Al Mayadeen",
+          "url": "https://english.almayadeen.net/news/politics/saudi-massacre-at-saada-correctional-facility-claims-41-live"
+        },
+        {
+          "name": "Shafaq News",
+          "url": "https://shafaq.com/en/World/Houthis-claim-five-strikes-across-Saudi-sites"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/"
+        }
+      ],
+      "what_it_means": "A war for bigger powers is killing prisoners, and now aims at the world's oil.",
+      "economic_impact": "Red Sea shipping risk pushes up fuel costs.",
+      "everyday_example": "It's like two feuding neighbors, each backed by a bigger gang, and the whole street pays.",
+      "image": "media/2026-12-13/bg_1.jpg"
+    }
+  ],
+  "video": "media/2026-12-13/episode.mp4",
+  "poster": "media/2026-12-13/poster.jpg",
+  "thumbnail": "media/2026-12-13/thumbnail.png"
+}
