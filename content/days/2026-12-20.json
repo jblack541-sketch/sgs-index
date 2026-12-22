@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-20",
+  "title": "SGS Weekly Recap Top 5",
+  "tagline": "The week in power: where the world leaned, and why.",
+  "discovery_note": "Overall, the week leaned Slightly Globalist.",
+  "video_credits": [],
+  "stories": [
+    {
+      "rank": 5,
+      "headline": "US House rejects defense bill with chat-scan rider",
+      "summary": "The US House voted 205 to 216 against a defense bill with a chat-scanning rider.",
+      "label": "Slightly Sovereign",
+      "why": "A threat to private encrypted chats was stalled, for now.",
+      "sources": [
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/stop-csam-act-encryption-ndaa-stalls"
+        },
+        {
+          "name": "Reclaim The Net",
+          "url": "https://reclaimthenet.org/ndaa-encryption-threat"
+        },
+        {
+          "name": "Techdirt",
+          "url": "https://www.techdirt.com/2026/12/15/republicans-race-to-jam-encryption-breaking-stop-csam-act-into-the-ndaa-before-losing-control-of-congress/"
+        }
+      ],
+      "what_it_means": "Lawmakers failed to slip an anti-encryption rule into a military bill.",
+      "economic_impact": "Messaging firms avoid lawsuit risks, though the push may return in January.",
+      "everyday_example": "It's like sneaking a rule to open your mail into a fire-department bill, and voting it down.",
+      "image": "media/2026-12-20/bg_5.jpg"
+    },
+    {
+      "rank": 4,
+      "headline": "ECB and Bank of Japan hike rates back to back",
+      "summary": "The European Central Bank hiked rates to 2.75%. The next day, the Bank of Japan hit a 31-year high of 1.5%.",
+      "label": "Moderately Globalist",
+      "why": "Unelected central banks tighten credit over energy costs.",
+      "sources": [
+        {
+          "name": "The File",
+          "url": "https://thefile.news/story/ecb-and-bank-of-japan-raise-interest-rates-dec18"
+        },
+        {
+          "name": "Brussels Signal",
+          "url": "https://brusselssignal.eu/2026/12/ecb-pushes-rates-into-restrictive-territory-with-third-hike-of-the-year/"
+        },
+        {
+          "name": "Macro Notebook",
+          "url": "https://macronotebook.com/2026/12/bank-of-japan-rate-rise-narrows-the-yen-carry-trade/"
+        }
+      ],
+      "what_it_means": "Unelected central banks are tightening money to fight war-driven energy costs.",
+      "economic_impact": "Higher rates squeeze mortgages, loans, and stocks across Europe and Japan.",
+      "everyday_example": "It's like your landlord raising rent because the gas bill jumped.",
+      "image": "media/2026-12-20/bg_4.jpg"
+    },
+    {
+      "rank": 3,
+      "headline": "EU bans a Central Asian nation's entire crypto sector",
+      "summary": "The EU passed its 22nd Russia sanctions package through 2029, banning a Central Asian country's entire crypto sector starting January 7.",
+      "label": "Strongly Globalist",
+      "why": "Brussels shuts down a non-member country's crypto rails.",
+      "sources": [
+        {
+          "name": "CoinTelegraph",
+          "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
+        },
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+        },
+        {
+          "name": "OCCRP",
+          "url": "https://www.occrp.org/en/news/brussels-bans-kyrgyzstans-entire-crypto-sector-in-major-crackdown-on-russian-sanctions-evasion"
+        },
+        {
+          "name": "European Commission",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
+        }
+      ],
+      "what_it_means": "Brussels is shutting down an outside nation's whole crypto industry to enforce its sanctions.",
+      "economic_impact": "Exchanges face tighter blocks, splitting global payment rails.",
+      "everyday_example": "It's like a city banning every bank in a neighboring town because outsiders used one cash machine.",
+      "image": "media/2026-12-20/bg_3.jpg"
+    },
+    {
+      "rank": 2,
+      "headline": "Congress overrides veto of Epstein Files Act II",
+      "summary": "Congress overrode Trump's veto of the Epstein Files Transparency Act II, 415 to 5 in the House and 98 to 1 in the Senate. Survivors and Oklahoma sued within hours.",
+      "label": "Moderately Sovereign",
+      "why": "Victims and states gain a legal hammer to pry files open.",
+      "sources": [
+        {
+          "name": "The American Conservative",
+          "url": "https://www.theamericanconservative.com/house-and-senate-override-epstein-files-veto-by-historic-margins/"
+        },
+        {
+          "name": "Reason",
+          "url": "https://reason.com/2026/12/17/congress-overrides-trumps-veto-on-new-epstein-files-release/"
+        },
+        {
+          "name": "Just the News",
+          "url": "https://justthenews.com/politics-policy/outgoing-house-senate-fire-parting-shot-trump-epstein-veto-override"
+        },
+        {
+          "name": "AP News",
+          "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105"
+        }
+      ],
+      "what_it_means": "Lawmakers gave victims and states a legal hammer to pry open elite abuse files.",
+      "economic_impact": "Wider disclosure raises legal risk for named institutions.",
+      "everyday_example": "It's like a town voting to unlock the filing cabinet after the mayor hid the key.",
+      "image": "media/2026-12-20/bg_2.jpg"
+    },
+    {
+      "rank": 1,
+      "headline": "Tankers hit by drones and mines in Strait of Hormuz",
+      "summary": "Drones hit up to eight oil tankers near the Strait of Hormuz, leaving three crew missing. Days later, Iran said two more tankers hit mines after demanding ships get permission to pass.",
+      "label": "Strongly Globalist",
+      "why": "A state uses mines and drones to gate the world's oil lane.",
+      "sources": [
+        {
+          "name": "Maritime Executive",
+          "url": "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks"
+        },
+        {
+          "name": "Seatrade Maritime",
+          "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+        },
+        {
+          "name": "Shafaq News",
+          "url": "https://shafaq.com/en/Middle-East/IRGC-Two-tankers-hit-mines-in-Hormuz"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/3fec1b0a85a0/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/"
+        }
+      ],
+      "what_it_means": "War is turning the world's top oil lane into a minefield controlled by force.",
+      "economic_impact": "Higher shipping insurance and oil near $87 raise fuel costs.",
+      "everyday_example": "It's like one neighbor throwing nails across the only highway into town.",
+      "image": "media/2026-12-20/bg_1.jpg"
+    }
+  ],
+  "video": "media/2026-12-20/episode.mp4",
+  "poster": "media/2026-12-20/poster.jpg",
+  "thumbnail": "media/2026-12-20/thumbnail.png"
+}
